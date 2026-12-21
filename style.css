@@ -78,6 +78,10 @@ body {
     letter-spacing: 1px;
 }
 
+.hero-subtitle a {
+    color: var(--text-color);
+}
+
 .dot-separator {
     display: none;
 }
